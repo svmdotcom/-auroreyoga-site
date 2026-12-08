@@ -1,0 +1,268 @@
+/* Aurore Yoga — design inspiré du modèle « Yogast » (déc. 2026).
+   Brun profond, terracotta, crème. Titres en Dosis (police du site), droits, texte en Manrope. */
+:root{
+  --brown:#5a2410;--brown-2:#6b2f17;--terra:#a9563a;--terra-dark:#8f4329;--peach:#eaa584;
+  --cream:#f7f1ea;--paper:#f7f1ea;--sand:#f1e2d3;--card:#fff;--ink:#3e2416;--muted:#6a4a3a;
+  --line:#e6d6c6;--accent:#96492d;--on-dark:#f7ebdd;
+  --display:"Dosis",sans-serif;--serif:var(--display);--sans:"Manrope",system-ui,sans-serif;
+  --radius:28px;--gap:clamp(10px,1.4vw,18px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+p{text-wrap:pretty}h1,h2,h3{text-wrap:balance}
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.01em}
+.hero h1,.head h2,.prices h2,.contact h2,.moon h2,dialog h2{font-weight:300;letter-spacing:-.02em}
+small{display:inline-block;font:600 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+
+/* Étiquettes de section avec étoiles, soulignement manuscrit des titres */
+.hero-text>small,.practice .head small,.moon aside>small,dialog>small{display:inline-flex;align-items:center;gap:10px}
+.hero-text>small::before,.hero-text>small::after,.practice .head small::before,.practice .head small::after,.moon aside>small::before,.moon aside>small::after,dialog>small::before,dialog>small::after{content:"";width:10px;height:10px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0C5.4 3.3 6.7 4.6 10 5 6.7 5.4 5.4 6.7 5 10 4.6 6.7 3.3 5.4 0 5 3.3 4.6 4.6 3.3 5 0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0C5.4 3.3 6.7 4.6 10 5 6.7 5.4 5.4 6.7 5 10 4.6 6.7 3.3 5.4 0 5 3.3 4.6 4.6 3.3 5 0Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.practice .head h2::after,.courses .head h2::after,.prices>div:first-child h2::after,.contact h2::after{content:"";display:block;width:150px;height:16px;margin-top:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 16' fill='none' stroke='%23a9563a' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M2 11c9-1 14-8 21-8 6 0 4 9 11 9 6 0 7-7 14-7 9 0 22 3 47 2 20-1 35-3 53-4'/%3E%3C/svg%3E") left center/contain no-repeat}
+.practice .head h2::after,.prices>div:first-child h2::after{margin-inline:auto}
+
+/* Boutons : pilule terracotta + pastille flèche */
+.button,.underline{font-family:var(--sans)}
+.button.reserve,.underline.reserve,dialog form button[type=submit]{position:relative;isolation:isolate;display:inline-flex;align-items:center;min-height:48px;padding:12px 70px 12px 24px;border:0;border-radius:999px;background:transparent;color:#fff;font:600 14px/1.25 var(--sans);letter-spacing:.01em;text-align:left;text-decoration:none;cursor:pointer;transition:transform .25s ease}
+.button.reserve::before,.underline.reserve::before,dialog form button[type=submit]::before{content:"";position:absolute;inset:0 52px 0 0;z-index:-1;border-radius:999px;background:var(--terra);transition:background-color .25s ease}
+.button.reserve::after,.underline.reserve::after,dialog form button[type=submit]::after{content:"";position:absolute;right:0;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;background:var(--peach) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233e2416' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M9 7h8v8'/%3E%3C/svg%3E") center/20px no-repeat;transition:transform .3s ease,background-color .25s ease}
+.button.reserve:focus-visible,.underline.reserve:focus-visible,dialog form button[type=submit]:focus-visible,.hero-whatsapp:focus-visible,.lang-choice:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+.practice .underline.reserve:focus-visible,.courses .underline.reserve:focus-visible,.prices .underline.reserve:focus-visible,dialog form button:focus-visible{outline-color:var(--terra)}
+@media(hover:hover){.button.reserve:hover::before,.underline.reserve:hover::before,dialog form button[type=submit]:hover::before{background:var(--terra-dark)}.button.reserve:hover::after,.underline.reserve:hover::after,dialog form button[type=submit]:hover::after{transform:rotate(45deg)}.button.reserve:hover,.underline.reserve:hover{transform:translateY(-1px)}}
+.hero-whatsapp{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border:1.5px solid rgba(247,235,221,.85);border-radius:999px;color:var(--on-dark);font:600 14px/1.25 var(--sans);text-decoration:none;transition:background-color .25s ease,color .25s ease}
+@media(hover:hover){.hero-whatsapp:hover{background:var(--on-dark);color:var(--brown)}}
+
+/* En-tête dans la carte d'accueil */
+header{position:absolute;z-index:5;top:var(--gap);left:var(--gap);right:var(--gap);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px clamp(20px,4vw,56px)}
+.brand{display:block;line-height:0;color:inherit;text-decoration:none}
+.brand-logo{display:block;width:150px;height:auto}
+header .brand-logo{filter:brightness(0) invert(1) sepia(.18) saturate(.6)}
+.switches{display:flex;gap:6px}
+.switches .lang-choice{min-width:48px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:#fff;color:var(--ink);font:600 13px var(--sans);letter-spacing:.06em;cursor:pointer;transition:background-color .2s ease,color .2s ease}
+.switches .lang-choice[aria-pressed="true"]{background:var(--terra);color:#fff}
+@media(hover:hover){.switches .lang-choice[aria-pressed="false"]:hover{background:var(--sand)}}
+
+/* Carte d'accueil */
+main{display:block}
+.hero{position:relative;margin:var(--gap);height:min(820px,calc(100svh - 2*var(--gap)));min-height:640px;border-radius:var(--radius);overflow:hidden;background:var(--brown);color:var(--on-dark);display:flex;align-items:center}
+.hero-image{position:absolute;inset:0 0 0 calc(40% - 2px);background-color:var(--brown);background-image:linear-gradient(90deg,var(--brown) 0,var(--brown) 4px,rgba(90,36,16,.62) 14%,rgba(90,36,16,0) 36%),url("assets/aurore-hero-premiere.webp");background-size:cover;background-position:center 27%}
+.hero::before{content:"";position:absolute;z-index:1;left:-60px;bottom:-40px;width:min(520px,46vw);aspect-ratio:900/550;background:url("assets/lotus-line-light.webp") center/contain no-repeat;opacity:.12;pointer-events:none}
+.hero-text{position:relative;z-index:2;width:min(560px,52%);margin-left:clamp(24px,6vw,96px);padding-top:70px}
+.hero small{color:var(--peach)}
+.hero h1{margin:18px 0 20px;font-size:clamp(46px,5vw,78px);line-height:1.02;color:var(--on-dark)}
+.hero h1 span{color:var(--peach)}
+.hero-text>p{max-width:440px;margin:0;font-size:17px;color:#f4e4d4}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
+
+/* Sections */
+.section{position:relative;padding:clamp(80px,9vw,130px) clamp(22px,7vw,110px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:48px;margin-bottom:56px}
+.head h2,.prices h2,.contact h2,.moon h2{margin:10px 0 0;font-size:clamp(36px,4.2vw,58px);line-height:1.08;color:var(--terra)}
+.head>p{max-width:420px;margin:0;color:var(--muted)}
+
+/* Pratiques : cartes blanches, photo coupée en biais */
+.practice{overflow:hidden}
+.practice::before{content:"";position:absolute;left:-70px;top:60px;width:260px;aspect-ratio:900/550;background:url("assets/lotus-line-terra.webp") center/contain no-repeat;opacity:.22;transform:rotate(-14deg);pointer-events:none}
+.practice .head{flex-direction:column;align-items:center;text-align:center;gap:18px}
+.practice .head>p{max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cards article{display:flex;flex-direction:column;background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(90,36,16,.06)}
+.cards .photo{height:290px;background-size:cover;background-position:center;clip-path:polygon(0 0,100% 0,100% 84%,0 100%)}
+.photo.hatha{background-image:url("assets/aurore-hatha-deuxieme.webp");background-position:58% 40%}
+.photo.restorative{background-image:url("assets/restorative-sunset-yoga.webp");background-position:62% center}
+.photo.lunar{background-image:url("assets/moonlit-cacao-yoga-retreat.webp")}
+.cards article>div:last-child{display:flex;flex:1;flex-direction:column;padding:14px 28px 30px}
+.cards small{letter-spacing:.12em}
+.cards h3{margin:10px 0 12px;font-size:28px;line-height:1.15;color:var(--ink)}
+.cards h3 span{color:var(--terra)}
+.cards p{margin:0 0 26px;font-size:15px;color:var(--muted)}
+.cards .underline.reserve{margin-top:auto;align-self:flex-start}
+.js .cards article.reveal{opacity:0;transform:translateX(44px);transition:opacity .72s ease,transform .82s cubic-bezier(.22,.61,.36,1)}
+.js .cards article.reveal:nth-child(2){transition-delay:.16s}.js .cards article.reveal:nth-child(3){transition-delay:.32s}
+.js .cards article.reveal.is-visible{opacity:1;transform:none}
+
+/* Pleine lune : grande carte brune */
+.moon{position:relative;overflow:hidden;display:grid;grid-template-columns:1.25fr .9fr;gap:clamp(36px,6vw,90px);align-items:center;margin:0 var(--gap);padding:clamp(64px,7vw,110px) clamp(24px,6vw,96px);border-radius:var(--radius);background:var(--brown);color:var(--on-dark)}
+.moon::after{content:"";position:absolute;right:-90px;bottom:-70px;width:min(560px,60vw);aspect-ratio:900/550;background:url("assets/lotus-line-light.webp") center/contain no-repeat;opacity:.1;pointer-events:none}
+.moon>*{position:relative;z-index:1}
+.moon h2{color:var(--on-dark)}.moon h2 span{color:var(--peach)}
+.moon>div>p{max-width:520px;margin:24px 0 0;color:#f0dccb}
+.moon aside{padding:34px;border:1px solid rgba(247,235,221,.2);border-radius:24px;background:rgba(255,255,255,.05)}
+.moon-logo{display:block;width:96px;height:96px;object-fit:contain;margin:0 0 18px}
+.moon aside>small{color:var(--peach)}
+.moon aside h3{margin:10px 0 6px;font-size:27px;line-height:1.2}
+.moon-dates{display:grid;margin:18px 0}
+.moon-dates article{padding:16px 0;border-top:1px solid rgba(247,235,221,.22)}
+.moon-dates article:last-child{border-bottom:1px solid rgba(247,235,221,.22)}
+.moon-dates time,.moon-dates b{display:block}
+.moon-dates time{font:600 13px/1.45 var(--sans);letter-spacing:.02em;color:var(--peach)}
+.moon-dates b{margin-top:4px;font:400 19px/1.3 var(--display)}
+.moon aside>p{margin:0;font-size:14px;color:#ead5c3}
+
+/* Cours : photo à grand arrondi + cartes blanches */
+.courses{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:clamp(36px,6vw,96px);align-items:center}
+.courses>.number,.courses .head>div>small[data-t="moment"],.course-cards>article:first-child>small[data-t="confirm"]{display:none!important}
+.courses-photo{grid-row:1/span 2;align-self:stretch;min-height:560px;border-radius:clamp(160px,20vw,300px) 24px 24px 24px;background:url("assets/aurore-contact.webp") 50% 40%/cover;background-color:var(--sand)}
+.courses .head{grid-column:2;display:block;margin:0 0 32px}
+.courses .head>p{margin-top:22px}
+.course-cards{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.course-cards article{display:flex;flex-direction:column;padding:28px;border-radius:22px;background:var(--card);box-shadow:0 18px 40px rgba(90,36,16,.06)}
+.course-cards h3{margin:0 0 10px;font-size:26px;line-height:1.15;color:var(--ink)}
+.course-cards p{margin:0 0 22px;font-size:15px;color:var(--muted)}
+.course-cards article:first-child .underline.reserve{margin-top:auto;align-self:flex-start}
+.group-class+.group-class{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.group-class{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:14px}
+.group-class h4{grid-column:1/-1;margin:0 0 6px;font-size:20px;line-height:1.2;color:var(--terra)}
+.group-class-schedule{display:grid;gap:2px;font:400 14px/1.5 var(--sans);color:var(--ink)}
+.group-class-schedule span:last-child{font-weight:600}
+.group-class-booking{display:block;line-height:0;border-radius:50%}
+.group-class-booking img{display:block;width:76px;height:auto;transition:transform .22s ease,filter .22s ease}
+a.group-class-booking:hover img,a.group-class-booking:focus-visible img{transform:scale(1.1);filter:drop-shadow(0 6px 11px rgba(90,36,16,.18))}
+a.group-class-booking:active img{transform:scale(.96)}
+
+/* Tarifs : panneau pêche, cartes blanches, carte pleine lune brune */
+.prices{margin:0 var(--gap);border-radius:var(--radius);background:var(--sand)}
+.prices>div:first-child{text-align:center;margin-bottom:48px}
+.tariff-list{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.tariff-list article{grid-column:span 2;display:flex;flex-direction:column;padding:30px 28px;border-radius:24px;background:var(--card);box-shadow:0 18px 40px rgba(90,36,16,.06)}
+.tariff-list article:nth-child(n+4){grid-column:span 3}
+.tariff-label{display:block;font:400 25px/1.18 var(--display);color:var(--ink)}
+.tariff-description{margin:10px 0 0;font-size:14px;line-height:1.6;color:var(--muted)}
+.tariff-price{display:flex;flex-direction:column;align-items:flex-start;margin:22px 0 24px;padding-top:20px;border-top:1px solid var(--line);font:400 34px/1.1 var(--display);color:var(--terra)}
+.tariff-price small{display:block;margin-top:6px;font:500 13px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+.tariff-list .tariff-reserve{margin-top:auto;align-self:flex-start}
+.tariff-list article:last-child{background:var(--brown);color:var(--on-dark)}
+.tariff-list article:last-child .tariff-label{color:var(--on-dark)}
+.tariff-list article:last-child .tariff-description,.tariff-list article:last-child .tariff-price small{color:#ead5c3}
+.tariff-list article:last-child .tariff-price{color:var(--peach);border-color:rgba(247,235,221,.22)}
+.tariff-list article:last-child .underline.reserve:focus-visible{outline-color:var(--peach)}
+.tariff-note{margin:22px 0 0;text-align:center;font-size:13px;color:var(--muted)}
+.practical-info{max-width:760px;margin:36px auto 0;padding:30px 32px;border-radius:24px;background:var(--card);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
+.practical-info h3{grid-column:1/-1;margin:0 0 6px;font-size:26px;color:var(--ink)}
+.practical-info p{position:relative;margin:0;padding-left:30px;font-size:14px;line-height:1.55}
+.practical-info p::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--terra) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 10.5 2.6 2.5L14 7.5'/%3E%3C/svg%3E") center/20px no-repeat}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,96px);align-items:center;padding:clamp(80px,9vw,130px) clamp(22px,7vw,110px)}
+.contact-image{width:100%;max-width:520px;aspect-ratio:1191/1600;border-radius:24px;background:url("assets/aurore-coucher-soleil.webp") center/cover;background-color:var(--sand);justify-self:center}
+.contact>div:last-child>small[data-t="contact"]{display:none!important}
+.contact h2 span{color:var(--ink)}
+.contact p{max-width:470px;margin:22px 0 0;color:var(--muted)}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:30px}
+.contact-whatsapp{display:inline-flex;align-items:center;gap:16px;color:var(--ink);text-decoration:none}
+.social-links{display:flex;align-items:center;gap:16px;flex-wrap:nowrap}
+.social-placeholder{display:grid;place-items:center;flex:none;width:56px;height:56px;border-radius:50%;border:1.5px solid var(--terra);background:var(--card);color:var(--terra);transition:transform .22s ease,background-color .22s ease,color .22s ease}
+.social-icon{width:26px;height:26px;fill:currentColor;stroke:currentColor;stroke-width:1.5}.instagram-icon{fill:none}
+.contact-whatsapp>span:last-child,.instagram-label{font:600 15px/1.4 var(--sans);letter-spacing:.02em;color:var(--ink);text-decoration:none;text-transform:none}
+@media(hover:hover){.contact-whatsapp:hover .social-placeholder,.instagram-link:hover{background:var(--terra);color:#fff;transform:translateY(-2px)}}
+
+/* Pied de page brun */
+footer{display:flex;align-items:end;justify-content:space-between;gap:28px;margin:0 var(--gap) var(--gap);padding:48px clamp(24px,6vw,96px);border-radius:var(--radius);background:var(--brown);color:var(--on-dark);font-size:13px}
+footer p{margin:0;line-height:1.7}
+footer .brand-logo{width:150px;filter:brightness(0) invert(1) sepia(.18) saturate(.6)}
+.legal-link{display:inline-block;padding:12px 0;color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.legal-link:hover,.legal-link:focus-visible{color:var(--peach);border-color:currentColor}
+
+/* Barre mobile */
+.mobile-booking-bar,.mobile-booking-bar[hidden]{display:none!important}
+
+/* Fenêtre de réservation */
+dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow-y:auto;border:0;border-radius:26px;padding:40px;background:var(--cream);color:var(--ink);box-shadow:0 24px 80px rgba(62,36,22,.35)}
+dialog::backdrop{background:rgba(58,22,9,.62)}
+dialog h2{margin:8px 0 6px;font-size:clamp(30px,4vw,40px);line-height:1.1;color:var(--terra)}
+dialog #context,dialog #booking-offer-summary{margin:6px 0;font-size:15px}
+dialog #booking-offer-summary{font-weight:600}
+.close{position:absolute;right:14px;top:12px;min-width:44px;min-height:44px;border:0;border-radius:50%;background:var(--sand);color:var(--ink);font:400 26px/1 var(--sans);cursor:pointer}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+label{display:grid;gap:6px;font:600 12px/1.4 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+label:last-of-type,form button,form #form-note,form #booking-price,form>p{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:46px;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:400 15px var(--sans);letter-spacing:0;text-transform:none}
+textarea{min-height:90px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--terra);outline-offset:1px}
+#booking-price{margin:0;font:400 22px/1.2 var(--display);color:var(--terra)}
+form>p{margin:0;font-size:13px;color:var(--muted)}
+#form-note{margin:0;color:var(--accent);font-size:13px}
+dialog form button[type=submit]{justify-self:start}
+.booking-moon-note{font:400 13px/1.5 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+.field-error{display:block;color:#8c2f1f;font:500 13px/1.4 var(--sans);letter-spacing:normal;text-transform:none}
+.field-error:empty{display:none}
+input[aria-invalid="true"],select[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#8c2f1f;outline:1px solid #8c2f1f}
+dialog [hidden]{display:none!important}
+
+/* Tablette */
+@media(max-width:1100px){
+  .hero-image{left:calc(34% - 2px)}
+  .hero-text{width:min(520px,58%)}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards article:last-child{grid-column:1/-1}
+  .cards article:last-child .photo{height:320px}
+  .course-cards{grid-template-columns:1fr}
+  .tariff-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tariff-list article,.tariff-list article:nth-child(n+4){grid-column:auto}
+  .tariff-list article:last-child{grid-column:1/-1}
+  .moon{grid-template-columns:1fr}
+}
+
+/* Téléphone */
+@media(max-width:767px){
+  :root{--radius:22px;--gap:10px}
+  header{padding:18px 18px}
+  .brand-logo{width:112px}
+  .switches{gap:4px}
+  .switches .lang-choice{min-width:44px;padding:0 10px;font-size:12px}
+  .hero{height:auto;min-height:calc(100svh - 2*var(--gap));max-height:none;align-items:flex-end}
+  .hero-image{left:0;background-image:linear-gradient(180deg,rgba(90,36,16,.35) 0%,rgba(90,36,16,0) 18%,rgba(90,36,16,0) 34%,rgba(90,36,16,.86) 56%,rgba(90,36,16,.97) 100%),url("assets/aurore-hero-premiere.webp");background-position:46% 0;background-size:cover}
+  .hero::before{width:300px;left:auto;right:-70px;bottom:-30px}
+  .hero-text{width:auto;margin:0;padding:330px 22px 30px}
+  .hero h1{font-size:clamp(40px,11.5vw,50px)}
+  .hero-text>p{font-size:16px}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .button,.hero-actions .hero-whatsapp{justify-content:center;text-align:center}
+  .hero-actions .button.reserve{justify-content:flex-start}
+  .section,.contact{padding:72px 20px}
+  .head,.practice .head{display:block;text-align:left;margin-bottom:36px}
+  .practice .head h2::after,.prices>div:first-child h2::after{margin-inline:0}
+  .head>p,.practice .head>p{margin-top:18px}
+  .practice::before{width:180px;left:auto;right:-50px;top:30px}
+  .cards{grid-template-columns:1fr;gap:20px}
+  .cards article:last-child{grid-column:auto}
+  .cards .photo,.cards article:last-child .photo{height:250px}
+  .cards article>div:last-child{padding:12px 22px 26px}
+  .js .cards article.reveal{transform:translateX(28px)}
+  .moon{padding:56px 22px;gap:32px}
+  .moon aside{padding:26px 22px}
+  .courses{display:block}
+  .courses-photo{min-height:0;aspect-ratio:4/4.4;margin-bottom:36px;border-radius:150px 22px 22px 22px}
+  .course-cards article{padding:24px 22px}
+  .prices>div:first-child{text-align:left;margin-bottom:32px}
+  .tariff-list{grid-template-columns:1fr;gap:16px}
+  .tariff-list article{padding:26px 22px}
+  .tariff-note{text-align:left}
+  .practical-info{grid-template-columns:1fr;padding:26px 22px}
+  .contact{grid-template-columns:1fr;gap:32px}
+  .contact-image{max-width:none;aspect-ratio:4/4.6}
+  footer{display:block;padding:40px 22px calc(90px + env(safe-area-inset-bottom))}
+  footer>*+*{margin-top:20px}
+  .mobile-booking-bar:not([hidden]){position:fixed;z-index:8;left:0;right:0;bottom:0;display:flex!important;align-items:center;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(247,241,234,.97);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(90,36,16,.12)}
+  .mobile-booking-bar .button.reserve{flex:1}
+  .mobile-booking-whatsapp{display:inline-flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:48px;border:1.5px solid var(--terra);border-radius:50%;color:var(--terra);text-decoration:none}
+  .mobile-booking-whatsapp svg{width:24px;height:24px;fill:currentColor;stroke:none}
+  body:has(dialog[open]) .mobile-booking-bar{display:none!important}
+  dialog{padding:34px 20px 26px}
+  dialog form,dialog form label{grid-template-columns:minmax(0,1fr)}
+  dialog form label,dialog form input,dialog form select,dialog form textarea,dialog form button,dialog form p{min-width:0;max-width:100%}
+}
+@media(max-width:380px){.hero h1{font-size:38px}.hero-text{padding-top:300px}}
+
+/* Pages légales : en-tête statique sur fond crème */
+header:has(.legal-nav){position:static;margin:var(--gap);border-radius:var(--radius);background:var(--brown)}
+header:has(.legal-nav) .legal-nav{color:var(--on-dark)}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .cards article.reveal{opacity:1;transform:none;transition:none}
+  .button.reserve,.underline.reserve,.button.reserve::after,.underline.reserve::after,.hero-whatsapp,.social-placeholder,.group-class-booking img{transition:none}
+}
+.legal-main>.legal-link{display:block;width:max-content;margin:0 0 6px}
+.legal-nav a{padding:12px 6px}
