@@ -37,7 +37,7 @@ small{display:inline-block;font:600 12px/1.4 var(--sans);letter-spacing:.14em;te
 header{position:absolute;z-index:5;top:var(--gap);left:var(--gap);right:var(--gap);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px clamp(20px,4vw,56px)}
 .brand{display:block;line-height:0;color:inherit;text-decoration:none}
 .brand-logo{display:block;width:150px;height:auto}
-header .brand-logo{filter:brightness(0) invert(1) sepia(.18) saturate(.6)}
+header .brand-logo{width:300px;filter:brightness(0) invert(1) sepia(.18) saturate(.6)}
 .switches{display:flex;gap:6px}
 .switches .lang-choice{min-width:48px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:#fff;color:var(--ink);font:600 13px var(--sans);letter-spacing:.06em;cursor:pointer;transition:background-color .2s ease,color .2s ease}
 .switches .lang-choice[aria-pressed="true"]{background:var(--terra);color:#fff}
@@ -209,6 +209,7 @@ dialog [hidden]{display:none!important}
   :root{--radius:22px;--gap:10px}
   header{padding:18px 18px}
   .brand-logo{width:112px}
+  header .brand-logo{width:168px}
   .switches{gap:4px}
   .switches .lang-choice{min-width:44px;padding:0 10px;font-size:12px}
   .hero{height:auto;min-height:calc(100svh - 2*var(--gap));max-height:none;align-items:flex-end}
@@ -253,7 +254,7 @@ dialog [hidden]{display:none!important}
   dialog form,dialog form label{grid-template-columns:minmax(0,1fr)}
   dialog form label,dialog form input,dialog form select,dialog form textarea,dialog form button,dialog form p{min-width:0;max-width:100%}
 }
-@media(max-width:380px){.hero h1{font-size:38px}.hero-text{padding-top:300px}}
+@media(max-width:380px){header .brand-logo{width:156px}.hero h1{font-size:38px}.hero-text{padding-top:300px}}
 
 /* Pages légales : en-tête statique sur fond crème */
 header:has(.legal-nav){position:static;margin:var(--gap);border-radius:var(--radius);background:var(--brown)}
