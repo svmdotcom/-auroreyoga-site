@@ -16,10 +16,8 @@ h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.01em}
 .hero h1,.head h2,.prices h2,.contact h2,.moon h2,dialog h2{font-weight:300;letter-spacing:-.02em}
 small{display:inline-block;font:600 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 
-/* Étiquettes de section avec étoiles, soulignement manuscrit des titres */
-.hero-text>small,.practice .head small,.moon aside>small,dialog>small{display:inline-flex;align-items:center;gap:10px}
-.hero-text>small::before,.hero-text>small::after,.practice .head small::before,.practice .head small::after,.moon aside>small::before,.moon aside>small::after,dialog>small::before,dialog>small::after{content:"";width:10px;height:10px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0C5.4 3.3 6.7 4.6 10 5 6.7 5.4 5.4 6.7 5 10 4.6 6.7 3.3 5.4 0 5 3.3 4.6 4.6 3.3 5 0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M5 0C5.4 3.3 6.7 4.6 10 5 6.7 5.4 5.4 6.7 5 10 4.6 6.7 3.3 5.4 0 5 3.3 4.6 4.6 3.3 5 0Z'/%3E%3C/svg%3E") center/contain no-repeat}
-.practice .head h2::after,.courses .head h2::after,.prices>div:first-child h2::after,.contact h2::after{content:"";display:block;width:150px;height:16px;margin-top:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 16' fill='none' stroke='%23a9563a' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M2 11c9-1 14-8 21-8 6 0 4 9 11 9 6 0 7-7 14-7 9 0 22 3 47 2 20-1 35-3 53-4'/%3E%3C/svg%3E") left center/contain no-repeat}
+/* Trait manuscrit : seulement sous les titres des pratiques et des tarifs */
+.practice .head h2::after,.prices>div:first-child h2::after{content:"";display:block;width:150px;height:16px;margin-top:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 16' fill='none' stroke='%23a9563a' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M2 11c9-1 14-8 21-8 6 0 4 9 11 9 6 0 7-7 14-7 9 0 22 3 47 2 20-1 35-3 53-4'/%3E%3C/svg%3E") left center/contain no-repeat}
 .practice .head h2::after,.prices>div:first-child h2::after{margin-inline:auto}
 
 /* Boutons : pilule terracotta + pastille flèche */
@@ -66,18 +64,17 @@ main{display:block}
 .practice::before{content:"";position:absolute;left:-70px;top:60px;width:260px;aspect-ratio:900/550;background:url("assets/lotus-line-terra.webp") center/contain no-repeat;opacity:.22;transform:rotate(-14deg);pointer-events:none}
 .practice .head{flex-direction:column;align-items:center;text-align:center;gap:18px}
 .practice .head>p{max-width:640px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.cards article{display:flex;flex-direction:column;background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(90,36,16,.06)}
-.cards .photo{height:290px;background-size:cover;background-position:center;clip-path:polygon(0 0,100% 0,100% 84%,0 100%)}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(56px,7vw,104px);max-width:1180px;margin:0 auto}
+.cards article{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:center}
+.cards article:nth-child(even) .photo{order:2}
+.cards .photo{aspect-ratio:4/3;border-radius:24px;background-size:cover;background-position:center}
 .photo.hatha{background-image:url("assets/aurore-hatha-deuxieme.webp");background-position:58% 40%}
 .photo.restorative{background-image:url("assets/restorative-sunset-yoga.webp");background-position:62% center}
 .photo.lunar{background-image:url("assets/moonlit-cacao-yoga-retreat.webp")}
-.cards article>div:last-child{display:flex;flex:1;flex-direction:column;padding:14px 28px 30px}
-.cards small{letter-spacing:.12em}
-.cards h3{margin:10px 0 12px;font-size:28px;line-height:1.15;color:var(--ink)}
+.cards article>div:last-child{display:flex;flex-direction:column;align-items:flex-start}
+.cards h3{margin:0 0 14px;font-size:clamp(30px,3vw,40px);line-height:1.1;color:var(--ink)}
 .cards h3 span{color:var(--terra)}
-.cards p{margin:0 0 26px;font-size:15px;color:var(--muted)}
-.cards .underline.reserve{margin-top:auto;align-self:flex-start}
+.cards p{max-width:440px;margin:0 0 28px;font-size:16px;color:var(--muted)}
 .js .cards article.reveal{opacity:0;transform:translateX(44px);transition:opacity .72s ease,transform .82s cubic-bezier(.22,.61,.36,1)}
 .js .cards article.reveal:nth-child(2){transition-delay:.16s}.js .cards article.reveal:nth-child(3){transition-delay:.32s}
 .js .cards article.reveal.is-visible{opacity:1;transform:none}
@@ -106,8 +103,8 @@ main{display:block}
 .courses-photo{grid-row:1/span 2;align-self:stretch;min-height:560px;border-radius:clamp(160px,20vw,300px) 24px 24px 24px;background:url("assets/aurore-contact.webp") 50% 40%/cover;background-color:var(--sand)}
 .courses .head{grid-column:2;display:block;margin:0 0 32px}
 .courses .head>p{margin-top:22px}
-.course-cards{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
-.course-cards article{display:flex;flex-direction:column;padding:28px;border-radius:22px;background:var(--card);box-shadow:0 18px 40px rgba(90,36,16,.06)}
+.course-cards{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+.course-cards article{display:flex;flex-direction:column;padding:28px 0 4px;border-top:1px solid var(--line)}
 .course-cards h3{margin:0 0 10px;font-size:26px;line-height:1.15;color:var(--ink)}
 .course-cards p{margin:0 0 22px;font-size:15px;color:var(--muted)}
 .course-cards article:first-child .underline.reserve{margin-top:auto;align-self:flex-start}
@@ -194,9 +191,6 @@ dialog [hidden]{display:none!important}
 @media(max-width:1100px){
   .hero-image{left:calc(34% - 2px)}
   .hero-text{width:min(520px,58%)}
-  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cards article:last-child{grid-column:1/-1}
-  .cards article:last-child .photo{height:320px}
   .course-cards{grid-template-columns:1fr}
   .tariff-list{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tariff-list article,.tariff-list article:nth-child(n+4){grid-column:auto}
@@ -226,16 +220,17 @@ dialog [hidden]{display:none!important}
   .practice .head h2::after,.prices>div:first-child h2::after{margin-inline:0}
   .head>p,.practice .head>p{margin-top:18px}
   .practice::before{width:180px;left:auto;right:-50px;top:30px}
-  .cards{grid-template-columns:1fr;gap:20px}
-  .cards article:last-child{grid-column:auto}
-  .cards .photo,.cards article:last-child .photo{height:250px}
-  .cards article>div:last-child{padding:12px 22px 26px}
+  .cards{gap:48px}
+  .cards article{grid-template-columns:minmax(0,1fr);gap:20px}
+  .cards article:nth-child(even) .photo{order:0}
+  .cards .photo{aspect-ratio:4/3.2;border-radius:20px}
+  .cards h3{font-size:30px}
   .js .cards article.reveal{transform:translateX(28px)}
   .moon{padding:56px 22px;gap:32px}
   .moon aside{padding:26px 22px}
   .courses{display:block}
   .courses-photo{min-height:0;aspect-ratio:4/4.4;margin-bottom:36px;border-radius:150px 22px 22px 22px}
-  .course-cards article{padding:24px 22px}
+  .course-cards article{padding:24px 0 4px}
   .prices>div:first-child{text-align:left;margin-bottom:32px}
   .tariff-list{grid-template-columns:1fr;gap:16px}
   .tariff-list article{padding:26px 22px}
