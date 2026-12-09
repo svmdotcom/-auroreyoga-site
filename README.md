@@ -1,6 +1,7 @@
-# Aurore Yoga — copie de test
+# auroreyoga.do
 
-Copie de test de la refonte d'auroreyoga.do (design inspiré du modèle Yogast, titres en Dosis), publiée avec GitHub Pages.
+Site d'Aurore Challet, professeure de yoga à Las Terrenas (Samaná, République dominicaine), publié avec GitHub Pages sur https://auroreyoga.do/.
 
-- Le vrai site reste sur https://auroreyoga.do/ ; cette copie n'est pas indexée (`noindex`, `robots.txt`) et n'envoie pas de statistiques Cloudflare.
-- Différences avec les fichiers de production : chemins relatifs pour fonctionner dans un sous-dossier (`app.js`, pages légales), balise `noindex`, sans statistiques.
+- Français à la racine, anglais dans `en/`, espagnol dans `es/`, avec leurs mentions légales.
+- `styles.css` : design (refonte de décembre 2026), `app.js` : textes par langue, réservation et message WhatsApp.
+- `CNAME` : domaine personnalisé. Ne pas supprimer.
