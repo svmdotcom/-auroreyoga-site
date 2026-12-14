@@ -262,3 +262,9 @@ header:has(.legal-nav) .legal-nav{color:var(--on-dark)}
 }
 .legal-main>.legal-link{display:block;width:max-content;margin:0 0 6px}
 .legal-nav a{padding:12px 6px}
+
+/* Cours collectifs : bouton de réservation sous l'horaire, logo à droite */
+.group-class .group-reserve{grid-column:1;justify-self:start;margin-top:14px}
+.group-class .group-class-booking{grid-row:2/4;grid-column:2}
+dialog form .booking-terms{margin:0;font-weight:600;color:var(--ink);font-size:14px}
+#form-note a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent);text-underline-offset:4px}
