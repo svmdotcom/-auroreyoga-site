@@ -22,7 +22,7 @@ Open tension, to resolve in the brief of any page: the priority audience is resi
 
 ## Positioning
 
-A single, named local teacher (not a studio chain) who teaches in three languages, practises on Las Terrenas beaches, gardens, villas and partner venues, and runs a recurring full moon yoga & cacao ceremony.
+A single, named local teacher (not a studio chain) who teaches in French and English (not Spanish for now; the site itself stays in FR/EN/ES), practises on Las Terrenas beaches, gardens, villas and partner venues, and runs a recurring full moon yoga & cacao ceremony.
 
 ## Operating Context
 
