@@ -135,10 +135,6 @@ a.group-class-booking:active img{transform:scale(.96)}
 .tariff-list article:last-child .tariff-price{color:var(--peach);border-color:rgba(247,235,221,.22)}
 .tariff-list article:last-child .underline.reserve:focus-visible{outline-color:var(--peach)}
 .tariff-note{margin:22px 0 0;text-align:center;font-size:13px;color:var(--muted)}
-.practical-info{max-width:760px;margin:36px auto 0;padding:30px 32px;border-radius:24px;background:var(--card);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px}
-.practical-info h3{grid-column:1/-1;margin:0 0 6px;font-size:26px;color:var(--ink)}
-.practical-info p{position:relative;margin:0;padding-left:30px;font-size:14px;line-height:1.55}
-.practical-info p::before{content:"";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--terra) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 10.5 2.6 2.5L14 7.5'/%3E%3C/svg%3E") center/20px no-repeat}
 
 /* Contact */
 .contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,96px);align-items:center;padding:clamp(80px,9vw,130px) clamp(22px,7vw,110px)}
@@ -235,8 +231,7 @@ dialog [hidden]{display:none!important}
   .tariff-list{grid-template-columns:1fr;gap:16px}
   .tariff-list article{padding:26px 22px}
   .tariff-note{text-align:left}
-  .practical-info{grid-template-columns:1fr;padding:26px 22px}
-  .contact{grid-template-columns:1fr;gap:32px}
+    .contact{grid-template-columns:1fr;gap:32px}
   .contact-image{max-width:none;aspect-ratio:4/4.6}
   footer{display:block;padding:40px 22px calc(90px + env(safe-area-inset-bottom))}
   footer>*+*{margin-top:20px}
@@ -263,8 +258,5 @@ header:has(.legal-nav) .legal-nav{color:var(--on-dark)}
 .legal-main>.legal-link{display:block;width:max-content;margin:0 0 6px}
 .legal-nav a{padding:12px 6px}
 
-/* Cours collectifs : bouton de réservation sous l'horaire, logo à droite */
-.group-class .group-reserve{grid-column:1;justify-self:start;margin-top:14px}
-.group-class .group-class-booking{grid-row:2/4;grid-column:2}
 dialog form .booking-terms{margin:0;font-weight:600;color:var(--ink);font-size:14px}
 #form-note a{color:var(--ink);font-weight:600;text-decoration-color:var(--accent);text-underline-offset:4px}
