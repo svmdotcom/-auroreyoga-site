@@ -14,7 +14,7 @@ Secondary (unranked, present in the current offer): visitors staying in villas o
 
 ## Product Purpose
 
-The site is the shop window and booking entry for Aurore Challet's yoga teaching in Las Terrenas. It lets a visitor understand what she offers, where, when and at what price, then send a ready-written WhatsApp booking request that Aurore confirms personally.
+The site is the shop window and booking entry for Aurore Favre's yoga teaching in Las Terrenas. It lets a visitor understand what she offers, where, when and at what price, then send a ready-written WhatsApp booking request that Aurore confirms personally.
 
 Success: more booking requests on WhatsApp, above all for private sessions (individual, duo, villa), which are the offer the business most wants to grow.
 
@@ -44,7 +44,7 @@ A single, named local teacher (not a studio chain) who teaches in French and Eng
 
 ## Brand Commitments
 
-- Name: "Aurore Yoga & Bien-être" (schema.org), teacher Aurore Challet.
+- Name: "Aurore Yoga & Bien-être" (schema.org), teacher Aurore Favre.
 - Partner logos in use: La Pala, SoulDream.
 - Voice: warm, simple, second person, no medical promises.
 - Naturopathy is not presented on the site as a service. It appears only in the Instagram handle (aurore_naturopathie_et_yoga). The Spanish meta description calls her "naturópata": confirm with the user before keeping it.
