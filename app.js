@@ -19,8 +19,7 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
   const d=document.querySelector('dialog'), form=d.querySelector('form'), fields=form.elements;
   const offer=fields.namedItem('offer'), name=fields.namedItem('firstName'), date=fields.namedItem('date'), moonDate=fields.namedItem('moonDate'), people=fields.namedItem('people'), message=fields.namedItem('message');
   const offerField=document.querySelector('#booking-offer-field'),regularField=document.querySelector('#booking-date-field'),moonField=document.querySelector('#booking-moon-date-field');
-  const summary=document.querySelector('#booking-offer-summary'),price=document.querySelector('#booking-price'),bar=document.querySelector('.mobile-booking-bar');
-  const hero=document.querySelector('.hero'),footer=document.querySelector('footer');
+  const summary=document.querySelector('#booking-offer-summary'),price=document.querySelector('#booking-price');
   let kind='general', chosen='solo';
   const priceKeys={pala:'groupPala',souldream:'groupSoul',solo:'priceIndividual',duo:'priceDuo',villa:'priceVilla',hotel:'priceHotel',moon:'priceMoon'};
   // Group class days (getDay: 1=Monday) and their start time.
@@ -52,11 +51,6 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     field.setAttribute('aria-invalid','true');
     const error=document.getElementById('booking-'+field.name+'-error');if(error)error.textContent=text;
   }
-  function hideBar(){
-    if(!bar)return;
-    const mobile=window.innerWidth<768, heroPassed=hero.getBoundingClientRect().bottom<=0, footerVisible=footer.getBoundingClientRect().top<window.innerHeight;
-    bar.hidden=!(mobile&&heroPassed&&!footerVisible&&!d.open);
-  }
   function update(){
     const moon=chosen==='moon';regularField.hidden=moon;moonField.hidden=!moon;
     date.disabled=moon;moonDate.disabled=!moon;date.min=today();
@@ -76,7 +70,7 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     for(const f of [name,offer,date,moonDate,people])clearError(f);
     date.min=today();fillOffers();fillMoon();people.value=String(defaultPeople(chosen));
     offerField.hidden=!['general','hatha','restorative'].includes(kind);
-    update();d.showModal();hideBar();
+    update();d.showModal();
   }
   document.querySelectorAll('.reserve').forEach(button=>button.onclick=()=>openBooking(button));
   d.querySelector('.close').onclick=()=>d.close();
@@ -116,8 +110,6 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     note.replaceChildren(copy[l].sentNote+' ',link);
     window.open(url,'_blank','noopener');
   };
-  d.addEventListener('close',hideBar);
-  window.addEventListener('scroll',hideBar,{passive:true});window.addEventListener('resize',hideBar,{passive:true});
   tr(l);
   const reservePrefix={fr:"R\u00e9server",en:"Book",es:"Reservar"};
   document.querySelectorAll('.reserve').forEach(button=>{
@@ -127,7 +119,6 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     const title=kind==='hatha'?'Hatha Yoga':keys[kind]?translatedText(keys[kind]):'';
     if(title)button.setAttribute('aria-label',reservePrefix[l]+': '+title);
   });
-  hideBar();
 })();
 
 ;(()=>{/* Refonte 2026-12 : bouton « Réserver » sans flèche (la pastille flèche est dessinée en CSS) et photo de la section Cours. */Object.assign(T.fr,{book:"Réserver",coursesImageAlt:"Aurore, les mains jointes, face à la mer."});Object.assign(T.en,{book:"Book",coursesImageAlt:"Aurore with her hands joined, facing the sea."});Object.assign(T.es,{book:"Reservar",coursesImageAlt:"Aurore con las manos juntas, frente al mar."});tr(l)})();
