@@ -28,8 +28,6 @@ small{display:inline-block;font:600 12px/1.4 var(--sans);letter-spacing:.14em;te
 .button.reserve:focus-visible,.underline.reserve:focus-visible,dialog form button[type=submit]:focus-visible,.hero-whatsapp:focus-visible,.lang-choice:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
 .practice .underline.reserve:focus-visible,.courses .underline.reserve:focus-visible,.prices .underline.reserve:focus-visible,dialog form button:focus-visible{outline-color:var(--terra)}
 @media(hover:hover){.button.reserve:hover::before,.underline.reserve:hover::before,dialog form button[type=submit]:hover::before{background:var(--terra-dark)}.button.reserve:hover::after,.underline.reserve:hover::after,dialog form button[type=submit]:hover::after{transform:rotate(45deg)}.button.reserve:hover,.underline.reserve:hover{transform:translateY(-1px)}}
-.hero-whatsapp{display:inline-flex;align-items:center;min-height:48px;padding:12px 24px;border:1.5px solid rgba(247,235,221,.85);border-radius:999px;color:var(--on-dark);font:600 14px/1.25 var(--sans);text-decoration:none;transition:background-color .25s ease,color .25s ease}
-@media(hover:hover){.hero-whatsapp:hover{background:var(--on-dark);color:var(--brown)}}
 
 /* En-tête dans la carte d'accueil */
 header{position:absolute;z-index:5;top:var(--gap);left:var(--gap);right:var(--gap);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px clamp(20px,4vw,56px)}
@@ -51,7 +49,6 @@ main{display:block}
 .hero h1{margin:18px 0 20px;font-size:clamp(46px,5vw,78px);line-height:1.02;color:var(--on-dark)}
 .hero h1 span{color:var(--peach)}
 .hero-text>p{max-width:440px;margin:0;font-size:17px;color:#f4e4d4}
-.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
 
 /* Sections */
 .section{position:relative;padding:clamp(80px,9vw,130px) clamp(22px,7vw,110px)}
@@ -208,9 +205,6 @@ dialog [hidden]{display:none!important}
   .hero-text{width:auto;margin:0;padding:330px 22px 30px}
   .hero h1{font-size:clamp(40px,11.5vw,50px)}
   .hero-text>p{font-size:16px}
-  .hero-actions{flex-direction:column;align-items:stretch}
-  .hero-actions .button,.hero-actions .hero-whatsapp{justify-content:center;text-align:center}
-  .hero-actions .button.reserve{justify-content:flex-start}
   .section,.contact{padding:72px 20px}
   .head,.practice .head{display:block;text-align:left;margin-bottom:36px}
   .practice .head h2::after,.prices>div:first-child h2::after{margin-inline:0}
