@@ -7,9 +7,9 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
 // Booking and responsive contact controls.
 (()=>{
   const copy={
-    fr:{heroReserve:"Réserver une séance",heroWhatsapp:"Écrire sur WhatsApp",mobileReserve:"Réserver",bookingOffer:"Offre",bookingDate:"Date souhaitée",bookingMoonDate:"Date de pleine lune souhaitée",bookingNext:"Vous allez être redirigé vers WhatsApp avec votre demande déjà rédigée. Je vous répondrai sous 24 h pour confirmer votre réservation.",bookingMessage:"Message (facultatif)",chooseOffer:"Choisissez une offre",chooseDate:"Choisissez une date de pleine lune",unavailable:"Prochaines dates à confirmer",nameError:"Indiquez votre prénom.",offerError:"Choisissez une offre.",dateError:"Choisissez une date à partir d’aujourd’hui.",moonError:"Choisissez l’une des dates de pleine lune disponibles.",peopleError:"Indiquez un nombre entier de participants entre 1 et 6.",forOne:"pour 1 personne",forTwo:"pour 2 personnes",forGroup:"pour 3 à 6 personnes",perPerson:"par personne",quote:"Sur devis",intro:"Bonjour Aurore, je m'appelle",want:"Je souhaite réserver",date:"Date souhaitée",people:"Nombre de participants",message:"Message",thanks:"Merci."},
-    en:{heroReserve:"Book a session",heroWhatsapp:"Write on WhatsApp",mobileReserve:"Book",bookingOffer:"Offer",bookingDate:"Preferred date",bookingMoonDate:"Preferred full moon date",bookingNext:"You will be redirected to WhatsApp with your request ready to send. I will reply within 24 hours to confirm your booking.",bookingMessage:"Message (optional)",chooseOffer:"Choose an offer",chooseDate:"Choose a full moon date",unavailable:"Next dates to be confirmed",nameError:"Please enter your first name.",offerError:"Please choose an offer.",dateError:"Choose today or a future date.",moonError:"Choose one of the available full moon dates.",peopleError:"Enter a whole number of participants from 1 to 6.",forOne:"for 1 person",forTwo:"for 2 people",forGroup:"for 3 to 6 people",perPerson:"per person",quote:"On request",intro:"Hello Aurore, my name is",want:"I would like to book",date:"Preferred date",people:"Number of participants",message:"Message",thanks:"Thank you."},
-    es:{heroReserve:"Reservar una sesión",heroWhatsapp:"Escribir por WhatsApp",mobileReserve:"Reservar",bookingOffer:"Oferta",bookingDate:"Fecha deseada",bookingMoonDate:"Fecha de luna llena deseada",bookingNext:"Serás redirigido a WhatsApp con tu solicitud ya preparada. Te responderé en un plazo de 24 horas para confirmar tu reserva.",bookingMessage:"Mensaje (opcional)",chooseOffer:"Elige una oferta",chooseDate:"Elige una fecha de luna llena",unavailable:"Próximas fechas por confirmar",nameError:"Introduce tu nombre.",offerError:"Elige una oferta.",dateError:"Elige la fecha de hoy o una fecha futura.",moonError:"Elige una de las fechas de luna llena disponibles.",peopleError:"Indica un número entero de participantes entre 1 y 6.",forOne:"para 1 persona",forTwo:"para 2 personas",forGroup:"para 3 a 6 personas",perPerson:"por persona",quote:"A cotizar",intro:"Hola Aurore, me llamo",want:"Me gustaría reservar",date:"Fecha deseada",people:"Número de participantes",message:"Mensaje",thanks:"Gracias."}
+    fr:{groupPala:"Cours collectif · La Pala",groupSoul:"Cours collectif · SoulDream (Playa Bonita)",dateEmpty:"Choisissez une date.",palaDayError:"À La Pala, le cours a lieu le mercredi (9:00 a.m.) ou le vendredi (5:30 p.m.).",soulDayError:"À SoulDream, le cours a lieu le lundi (5:00 p.m.).",bookingTerms:"Aucun paiement en ligne · annulation gratuite jusqu’à 24 h avant.",sentNote:"Votre demande est prête dans WhatsApp. Rien ne s’est ouvert ?",openWhatsapp:"Ouvrir WhatsApp",colon:" : ",heroReserve:"Réserver une séance",heroWhatsapp:"Écrire sur WhatsApp",mobileReserve:"Réserver",bookingOffer:"Offre",bookingDate:"Date souhaitée",bookingMoonDate:"Date de pleine lune souhaitée",bookingNext:"Vous allez être redirigé vers WhatsApp avec votre demande déjà rédigée. Je vous répondrai sous 24 h pour confirmer votre réservation.",bookingMessage:"Message (facultatif)",chooseOffer:"Choisissez une offre",chooseDate:"Choisissez une date de pleine lune",unavailable:"Prochaines dates à confirmer",nameError:"Indiquez votre prénom.",offerError:"Choisissez une offre.",dateError:"Choisissez une date à partir d’aujourd’hui.",moonError:"Choisissez l’une des dates de pleine lune disponibles.",peopleError:"Indiquez un nombre entier de participants entre 1 et 6.",forOne:"pour 1 personne",forTwo:"pour 2 personnes",forGroup:"pour 3 à 6 personnes",perPerson:"par personne",quote:"Sur devis",intro:"Bonjour Aurore, je m'appelle",want:"Je souhaite réserver",date:"Date souhaitée",people:"Nombre de participants",message:"Message",thanks:"Merci."},
+    en:{groupPala:"Group class · La Pala",groupSoul:"Group class · SoulDream (Playa Bonita)",dateEmpty:"Choose a date.",palaDayError:"At La Pala, the class is on Wednesday (9:00 a.m.) or Friday (5:30 p.m.).",soulDayError:"At SoulDream, the class is on Monday (5:00 p.m.).",bookingTerms:"No online payment · free cancellation up to 24 hours before.",sentNote:"Your request is ready in WhatsApp. Nothing opened?",openWhatsapp:"Open WhatsApp",colon:": ",heroReserve:"Book a session",heroWhatsapp:"Write on WhatsApp",mobileReserve:"Book",bookingOffer:"Offer",bookingDate:"Preferred date",bookingMoonDate:"Preferred full moon date",bookingNext:"You will be redirected to WhatsApp with your request ready to send. I will reply within 24 hours to confirm your booking.",bookingMessage:"Message (optional)",chooseOffer:"Choose an offer",chooseDate:"Choose a full moon date",unavailable:"Next dates to be confirmed",nameError:"Please enter your first name.",offerError:"Please choose an offer.",dateError:"Choose today or a future date.",moonError:"Choose one of the available full moon dates.",peopleError:"Enter a whole number of participants from 1 to 6.",forOne:"for 1 person",forTwo:"for 2 people",forGroup:"for 3 to 6 people",perPerson:"per person",quote:"On request",intro:"Hello Aurore, my name is",want:"I would like to book",date:"Preferred date",people:"Number of participants",message:"Message",thanks:"Thank you."},
+    es:{groupPala:"Clase grupal · La Pala",groupSoul:"Clase grupal · SoulDream (Playa Bonita)",dateEmpty:"Elige una fecha.",palaDayError:"En La Pala, la clase es el miércoles (9:00 a.m.) o el viernes (5:30 p.m.).",soulDayError:"En SoulDream, la clase es el lunes (5:00 p.m.).",bookingTerms:"Sin pago en línea · cancelación gratuita hasta 24 horas antes.",sentNote:"Tu solicitud está lista en WhatsApp. ¿No se abrió nada?",openWhatsapp:"Abrir WhatsApp",colon:": ",heroReserve:"Reservar una sesión",heroWhatsapp:"Escribir por WhatsApp",mobileReserve:"Reservar",bookingOffer:"Oferta",bookingDate:"Fecha deseada",bookingMoonDate:"Fecha de luna llena deseada",bookingNext:"Serás redirigido a WhatsApp con tu solicitud ya preparada. Te responderé en un plazo de 24 horas para confirmar tu reserva.",bookingMessage:"Mensaje (opcional)",chooseOffer:"Elige una oferta",chooseDate:"Elige una fecha de luna llena",unavailable:"Próximas fechas por confirmar",nameError:"Introduce tu nombre.",offerError:"Elige una oferta.",dateError:"Elige la fecha de hoy o una fecha futura.",moonError:"Elige una de las fechas de luna llena disponibles.",peopleError:"Indica un número entero de participantes entre 1 y 6.",forOne:"para 1 persona",forTwo:"para 2 personas",forGroup:"para 3 a 6 personas",perPerson:"por persona",quote:"A cotizar",intro:"Hola Aurore, me llamo",want:"Me gustaría reservar",date:"Fecha deseada",people:"Número de participantes",message:"Mensaje",thanks:"Gracias."}
   };
   for(const lang of ['fr','en','es']){
     Object.assign(T[lang],copy[lang]);
@@ -22,8 +22,14 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
   const summary=document.querySelector('#booking-offer-summary'),price=document.querySelector('#booking-price'),bar=document.querySelector('.mobile-booking-bar');
   const hero=document.querySelector('.hero'),footer=document.querySelector('footer');
   let kind='general', chosen='solo';
-  const priceKeys={solo:'priceIndividual',duo:'priceDuo',villa:'priceVilla',hotel:'priceHotel',moon:'priceMoon'};
-  const amounts={solo:'4 400 RD$',duo:'5 000 RD$',villa:'6 500 RD$',moon:'1 800 RD$'};
+  const priceKeys={pala:'groupPala',souldream:'groupSoul',solo:'priceIndividual',duo:'priceDuo',villa:'priceVilla',hotel:'priceHotel',moon:'priceMoon'};
+  // Group class days (getDay: 1=Monday) and their start time.
+  const groupSlots={pala:{3:'9:00 a.m.',5:'5:30 p.m.'},souldream:{1:'5:00 p.m.'}};
+  const dayOf=v=>new Date(v+'T12:00:00Z').getUTCDay();
+  const longDate=v=>new Intl.DateTimeFormat(l,{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(v+'T12:00:00Z'));
+  const sentence=s=>/[.!?]$/.test(s)?s:s+'.';
+  const note=document.querySelector('#form-note');
+  const amounts={pala:'500 RD$',souldream:'600 RD$',solo:'4 400 RD$',duo:'5 000 RD$',villa:'6 500 RD$',moon:'1 800 RD$'};
   const today=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Santo_Domingo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(v=>[v.type,v.value]));return `${p.year}-${p.month}-${p.day}`;};
   const translatedText=(key)=>{const span=document.createElement('span');span.innerHTML=T[l][key];return span.textContent;};
   const availableMoonDates=()=>[...document.querySelectorAll('#events .moon-dates time[datetime]')].map(el=>({value:el.getAttribute('datetime').slice(0,10),label:el.textContent.trim()})).filter(item=>item.value>=today());
@@ -33,7 +39,7 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     for(const item of dates) moonDate.add(new Option(item.label,item.value));
   }
   function fillOffers(){
-    const allowed=(kind==='hatha'||kind==='restorative')?['solo','duo','villa','hotel']:['solo','duo','villa','hotel','moon'];
+    const allowed=kind==='restorative'?['solo','duo','villa','hotel']:kind==='hatha'?['pala','souldream','solo','duo','villa','hotel']:['pala','souldream','solo','duo','villa','hotel','moon'];
     offer.replaceChildren(new Option(copy[l].chooseOffer,''));
     for(const item of allowed) offer.add(new Option(translatedText(priceKeys[item]),item));
     offer.value=chosen;
@@ -66,7 +72,8 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     kind=trigger.dataset.kind||'general';
     chosen=({private:'solo',hatha:'solo',restorative:'solo',general:'solo'})[kind]||kind;
     if(!priceKeys[chosen])chosen='solo';
-    form.reset();for(const f of [name,offer,date,moonDate,people])clearError(f);
+    const keep=[name.value,message.value];form.reset();[name.value,message.value]=keep;note.replaceChildren();
+    for(const f of [name,offer,date,moonDate,people])clearError(f);
     date.min=today();fillOffers();fillMoon();people.value=String(defaultPeople(chosen));
     offerField.hidden=!['general','hatha','restorative'].includes(kind);
     update();d.showModal();hideBar();
@@ -76,7 +83,7 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
   offer.addEventListener('change',()=>{clearError(offer);if(!priceKeys[offer.value])return;chosen=offer.value;people.value=String(defaultPeople(chosen));fillMoon();update();});
   people.addEventListener('input',()=>{
     clearError(people);const n=Number(people.value);
-    if(Number.isInteger(n)&&n>=1&&n<=6&&chosen!=='moon'&&chosen!=='hotel'){
+    if(Number.isInteger(n)&&n>=1&&n<=6&&['solo','duo','villa'].includes(chosen)){
       chosen=n===1?'solo':n===2?'duo':'villa';update();
     }
   });
@@ -89,17 +96,25 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
     const selectedDate=chosen==='moon'?moonDate:date;
     if(chosen==='moon'){
       if(!availableMoonDates().some(item=>item.value===moonDate.value))bad(moonDate,copy[l].moonError);
-    }else if(!date.value||date.value<today()||!date.validity.valid)bad(date,copy[l].dateError);
+    }else if(!date.value)bad(date,copy[l].dateEmpty);
+    else if(date.value<today()||!date.validity.valid)bad(date,copy[l].dateError);
+    else if(groupSlots[chosen]&&!groupSlots[chosen][dayOf(date.value)])bad(date,copy[l][chosen==='pala'?'palaDayError':'soulDayError']);
     const n=Number(people.value);
     if(!people.value||!Number.isInteger(n)||n<1||n>6)bad(people,copy[l].peopleError);
     if(first){first.focus();return;}
     const practice=kind==='hatha'?'Hatha Yoga':kind==='restorative'?translatedText('restTitle'):'';
     const offerText=translatedText(priceKeys[chosen]);
-    const dateText=chosen==='moon'?moonDate.selectedOptions[0].textContent:selectedDate.value;
-    const parts=[copy[l].intro+' '+name.value.trim()+'.',copy[l].want+' '+(practice?practice+' — ':'')+offerText+'.',copy[l].date+' : '+dateText+'.',copy[l].people+' : '+n+'.'];
-    if(message.value.trim())parts.push(copy[l].message+' : '+message.value.trim());
+    const slot=groupSlots[chosen]&&groupSlots[chosen][dayOf(date.value)];
+    const dateText=chosen==='moon'?moonDate.selectedOptions[0].textContent:longDate(date.value)+(slot?' · '+slot:'');
+    const c=copy[l].colon;
+    const parts=[copy[l].intro+' '+name.value.trim()+'.',copy[l].want+' '+(practice?practice+' — ':'')+offerText+'.',sentence(copy[l].date+c+dateText),copy[l].people+c+n+'.'];
+    if(message.value.trim())parts.push(sentence(copy[l].message+c+message.value.trim()));
     parts.push(copy[l].thanks);
-    window.open('https://wa.me/'+C.whatsappNumber+'?text='+encodeURIComponent(parts.join(' ')),'_blank','noopener');
+    const url='https://wa.me/'+C.whatsappNumber+'?text='+encodeURIComponent(parts.join(' '));
+    // In-app browsers (Instagram, Facebook) may block the new tab silently: always show a direct link.
+    const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.textContent=copy[l].openWhatsapp;
+    note.replaceChildren(copy[l].sentNote+' ',link);
+    window.open(url,'_blank','noopener');
   };
   d.addEventListener('close',hideBar);
   window.addEventListener('scroll',hideBar,{passive:true});window.addEventListener('resize',hideBar,{passive:true});
@@ -108,7 +123,7 @@ const C={whatsappNumber:"18299344433"};let l="fr",k="general";const T={fr:{pageT
   document.querySelectorAll('.reserve').forEach(button=>{
     const kind=button.dataset.kind;
     if(kind==='general'){button.setAttribute('aria-label',copy[l].heroReserve);return;}
-    const keys={private:'priceIndividual',solo:'priceIndividual',duo:'priceDuo',villa:'priceVilla',hotel:'priceHotel',moon:'priceMoon',restorative:'restTitle'};
+    const keys={pala:'groupPala',souldream:'groupSoul',private:'priceIndividual',solo:'priceIndividual',duo:'priceDuo',villa:'priceVilla',hotel:'priceHotel',moon:'priceMoon',restorative:'restTitle'};
     const title=kind==='hatha'?'Hatha Yoga':keys[kind]?translatedText(keys[kind]):'';
     if(title)button.setAttribute('aria-label',reservePrefix[l]+': '+title);
   });
