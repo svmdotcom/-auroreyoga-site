@@ -29,7 +29,7 @@ A single, named local teacher (not a studio chain) who teaches in three language
 - Booking runs only through WhatsApp (+1 829 934 4433): the site's form builds a prefilled message and opens wa.me. No online payment, no account, no calendar sync.
 - Aurore confirms each booking by hand and answers within 24 h.
 - Payment on site: cash in RD$ or USD, or bank transfer.
-- La Pala has no booking and no online payment: visitors just let Aurore know they are coming (user, Dec 2026). Do not link La Pala's booking platform.
+- Group classes (La Pala, SoulDream) have no booking and no online payment: visitors just let Aurore know they are coming (user, Dec 2026). Partner logos open the venue in Google Maps. No free-cancellation promise on the site (removed at the user's request).
 - Recurring group classes: La Pala (Wednesday 9:00 a.m., Friday 5:30 p.m., 500 RD$) and SoulDream, Playa Bonita (Monday 5:00 p.m., 600 RD$).
 - Full moon dates are entered by hand and must be updated each month.
 - Times are local (America/Santo_Domingo).
