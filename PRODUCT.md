@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Primary: residents and expatriates living in Las Terrenas and the Samaná peninsula who want a regular yoga practice close to home. They read the site in French, English or Spanish, mostly on a phone, and act through WhatsApp.
+Primary: residents and expatriates living in Las Terrenas and the Samaná peninsula who want a regular yoga practice close to home. They read the site in French or English, mostly on a phone, and act through WhatsApp.
 
 Secondary (unranked, present in the current offer): visitors staying in villas or hotels for a short period, and hotels, spas, retreat organisers or event hosts asking for a quote.
 
@@ -37,7 +37,7 @@ A single, named local teacher (not a studio chain) who teaches in French and Eng
 ## Capabilities and Constraints
 
 - Static site on GitHub Pages, custom domain auroreyoga.do (`CNAME` must stay). The `main` branch publishes live; work happens on other branches.
-- French at the root, English in `en/`, Spanish in `es/`, each with its own legal page. All copy lives in `app.js` (per-language dictionaries) and must change in all three languages together.
+- French at the root and English in `en/`, each with its own legal page. Spanish version paused (Dec 2026, Aurore does not teach in Spanish for now): `es/` pages only redirect to the French ones; Spanish texts remain in `app.js` and the old pages in git history. All copy lives in `app.js` (per-language dictionaries) and must change in all three languages together.
 - Prices are in RD$; USD equivalents are indicative only.
 - Displayed prices (Dec 2026): private villa session 6 500 RD$ for a private group of 3 to 6 people; full moon & cacao 1 800 RD$ per person. In `app.js`, later `Object.assign` blocks override earlier keys: the last value is the one shown, and the static HTML must match it (search engines read the HTML).
 - Unused legacy keys remain in `app.js` (old prices `villaPrice` 7 500 DOP, `collectivePrice`, `privatePrice`, `notice`, `portrait`, `aboutText`, `meet`). They are not displayed and must not be revived as current facts.
