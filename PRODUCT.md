@@ -38,6 +38,7 @@ A single, named local teacher (not a studio chain) who teaches in three language
 - Static site on GitHub Pages, custom domain auroreyoga.do (`CNAME` must stay). The `main` branch publishes live; work happens on other branches.
 - French at the root, English in `en/`, Spanish in `es/`, each with its own legal page. All copy lives in `app.js` (per-language dictionaries) and must change in all three languages together.
 - Prices are in RD$; USD equivalents are indicative only.
+- Displayed prices (Dec 2026): private villa session 6 500 RD$ for a private group of 3 to 6 people; full moon & cacao 1 800 RD$ per person. In `app.js`, later `Object.assign` blocks override earlier keys: the last value is the one shown, and the static HTML must match it (search engines read the HTML).
 - Unused legacy keys remain in `app.js` (old prices `villaPrice` 7 500 DOP, `collectivePrice`, `privatePrice`, `notice`, `portrait`, `aboutText`, `meet`). They are not displayed and must not be revived as current facts.
 
 ## Brand Commitments
